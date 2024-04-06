@@ -1,0 +1,2 @@
+imports:
+    - { resource: '@GewebeSyliusVATPlugin/config/app/config.yml'}
