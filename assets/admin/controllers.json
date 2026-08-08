@@ -1,5 +1,8 @@
 {
   "controllers": {
+    "@sylius-cms-plugin/admin": {
+      "preview": { "enabled": true, "fetch": "lazy" }
+    },
     "@sylius/admin-bundle": {
       "slug": { "enabled": true, "fetch": "lazy" },
       "taxon-slug": { "enabled": true, "fetch": "lazy" },

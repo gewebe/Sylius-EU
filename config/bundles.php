@@ -65,4 +65,5 @@ return [
     Gewebe\SyliusVATPlugin\GewebeSyliusVATPlugin::class => ['all' => true],
     SitemapPlugin\SitemapPlugin::class => ['all' => true],
     Synolia\SyliusGDPRPlugin\SynoliaSyliusGDPRPlugin::class => ['all' => true],
+    Sylius\CmsPlugin\SyliusCmsPlugin::class => ['all' => true],
 ];

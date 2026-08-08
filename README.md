@@ -6,6 +6,7 @@ based on Sylius 2.2 and Symfony 7.4.
 
 ### Features
 - General Data Protection Regulation (GDPR)
+- CMS pages, blocks, collections and media
 - EU VAT setup
 - EU billing and address information
 
@@ -17,10 +18,14 @@ based on Sylius 2.2 and Symfony 7.4.
 
 ## Upgrade notes
 
-The BitBag CMS and Setono Terms plugins are not part of this Sylius 2.2 version,
-because their available stable releases do not support Sylius 2.2. Projects that
-used their content or terms acceptance flow need a compatible replacement before
-deploying this upgrade.
+The former BitBag CMS integration has been replaced by the official
+`sylius/cms-plugin`. The Setono Terms plugin is not part of this Sylius 2.2
+version because its available releases do not support Sylius 2.2. Projects that
+used its terms acceptance flow need a compatible replacement before deploying
+this upgrade.
+
+The official CMS plugin collects mandatory, non-identifying technical telemetry.
+See its `TELEMETRY_POLICY.md` for the exact scope.
 
 ## Installation
 

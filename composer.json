@@ -24,11 +24,12 @@
         }
     ],
     "require": {
+        "php": "^8.3",
         "api-platform/metadata": "~4.2.0",
         "api-platform/symfony": "~4.2.0",
-        "php": "^8.3",
         "gewebe/sylius-vat-plugin": "^2.2",
         "stefandoorn/sitemap-plugin": "^3.0",
+        "sylius/cms-plugin": "^1.1",
         "sylius/paypal-plugin": "^2.0",
         "sylius/sylius": "^2.2",
         "symfony/dotenv": "^7.4",
