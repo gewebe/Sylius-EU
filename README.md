@@ -1,13 +1,26 @@
 
 # Sylius EU
 
-This is a draft for a Sylius EU compliant template for starting new projects.
+This is a draft for a Sylius EU compliant template for starting new projects,
+based on Sylius 2.2 and Symfony 7.4.
 
 ### Features
 - General Data Protection Regulation (GDPR)
-- Terms and conditions
-- Legal information
-- VAT Tax
+- EU VAT setup
+- EU billing and address information
+
+## Requirements
+
+- PHP 8.3 or newer
+- Composer 2
+- Node.js 20 and Yarn, or Docker with Compose
+
+## Upgrade notes
+
+The BitBag CMS and Setono Terms plugins are not part of this Sylius 2.2 version,
+because their available stable releases do not support Sylius 2.2. Projects that
+used their content or terms acceptance flow need a compatible replacement before
+deploying this upgrade.
 
 ## Installation
 
@@ -36,7 +49,7 @@ sudo sh get-docker.sh
 export MYSQL_PASSWORD=SLyPJLaye7
 
 docker compose -f docker-compose.prod.yml up -d
-docker compose -f docker-compose.prod.yml exec php bin/console sylius:fixtures:load --no-interaction
+docker compose -f docker-compose.prod.yml exec php bin/console sylius:fixtures:load default_eu --no-interaction
 ```
 
 ## Troubleshooting

@@ -1,0 +1,17 @@
+{
+    "_hash": "f0e5f7dea6d495606856d2a244c4f3420abacd8bf8975ff1caab5efa2ddb220f",
+    "patches": {
+        "symfony/type-info": [
+            {
+                "package": "symfony/type-info",
+                "description": "Fix invalid object/class template unions during API metadata loading",
+                "url": "patches/symfony-type-info-union-fix.patch",
+                "sha256": "9775c76692fd65bb07d55747393e3d4c90d184e330ae29f0be921b3fa293cafa",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ]
+    }
+}

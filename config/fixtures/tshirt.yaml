@@ -97,7 +97,7 @@ sylius_fixtures:
                                 product_options:
                                     - 't_shirt_size'
                                 images:
-                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/woman/t-shirt_01.jpg', type: 'main' }
+                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/woman/t-shirt_01_1.webp', type: 'main' }
 
                             -   name: 'Loose white designer T-Shirt'
                                 tax_category: 'standard'
@@ -114,7 +114,7 @@ sylius_fixtures:
                                 product_options:
                                     - 't_shirt_size'
                                 images:
-                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/woman/t-shirt_02.jpg', type: 'main' }
+                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/woman/t-shirt_02_1.webp', type: 'main' }
 
                             -   name: 'Ribbed copper slim fit Tee'
                                 tax_category: 'standard'
@@ -131,7 +131,7 @@ sylius_fixtures:
                                 product_options:
                                     - 't_shirt_size'
                                 images:
-                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/woman/t-shirt_03.jpg', type: 'main' }
+                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/woman/t-shirt_03_1.webp', type: 'main' }
 
                             -   name: 'Sport basic white T-Shirt'
                                 tax_category: 'standard'
@@ -148,7 +148,7 @@ sylius_fixtures:
                                 product_options:
                                     - 't_shirt_size'
                                 images:
-                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/man/t-shirt_01.jpg', type: 'main' }
+                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/man/t-shirt_01_1.webp', type: 'main' }
 
                             -   name: 'Raglan grey & black Tee'
                                 tax_category: 'standard'
@@ -165,7 +165,7 @@ sylius_fixtures:
                                 product_options:
                                     - 't_shirt_size'
                                 images:
-                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/man/t-shirt_02.jpg', type: 'main' }
+                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/man/t-shirt_02_1.webp', type: 'main' }
 
                             -   name: 'Oversize white cotton T-Shirt'
                                 tax_category: 'standard'
@@ -182,4 +182,4 @@ sylius_fixtures:
                                 product_options:
                                     - 't_shirt_size'
                                 images:
-                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/man/t-shirt_03.jpg', type: 'main' }
+                                    - { path: '@SyliusCoreBundle/Resources/fixtures/t-shirts/man/t-shirt_03_1.webp', type: 'main' }

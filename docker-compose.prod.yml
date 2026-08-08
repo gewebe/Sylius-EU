@@ -11,12 +11,14 @@ services:
       APP_ENV: prod
       APP_SECRET: EDITME
       DATABASE_URL: mysql://sylius:${MYSQL_PASSWORD}@mysql/sylius_prod
-      MAILER_URL: smtp://localhost
+      MAILER_DSN: smtp://localhost
       MESSENGER_TRANSPORT_DSN: doctrine://default
       SYLIUS_MESSENGER_TRANSPORT_MAIN_DSN: doctrine://default
       SYLIUS_MESSENGER_TRANSPORT_MAIN_FAILED_DSN: doctrine://default?queue_name=main_failed
       SYLIUS_MESSENGER_TRANSPORT_CATALOG_PROMOTION_REMOVAL_DSN: doctrine://default?queue_name=catalog_promotion_removal
       SYLIUS_MESSENGER_TRANSPORT_CATALOG_PROMOTION_REMOVAL_FAILED_DSN: doctrine://default?queue_name=catalog_promotion_removal_failed
+      SYLIUS_MESSENGER_TRANSPORT_PAYMENT_REQUEST_DSN: doctrine://default?queue_name=payment_request
+      SYLIUS_MESSENGER_TRANSPORT_PAYMENT_REQUEST_FAILED_DSN: doctrine://default?queue_name=payment_request_failed
       PHP_DATE_TIMEZONE: ${PHP_DATE_TIMEZONE:-UTC}
     volumes:
       # use a bind-mounted host directory, as we want to keep the sessions
@@ -61,6 +63,8 @@ services:
       SYLIUS_MESSENGER_TRANSPORT_MAIN_FAILED_DSN: doctrine://default?queue_name=main_failed
       SYLIUS_MESSENGER_TRANSPORT_CATALOG_PROMOTION_REMOVAL_DSN: doctrine://default?queue_name=catalog_promotion_removal
       SYLIUS_MESSENGER_TRANSPORT_CATALOG_PROMOTION_REMOVAL_FAILED_DSN: doctrine://default?queue_name=catalog_promotion_removal_failed
+      SYLIUS_MESSENGER_TRANSPORT_PAYMENT_REQUEST_DSN: doctrine://default?queue_name=payment_request
+      SYLIUS_MESSENGER_TRANSPORT_PAYMENT_REQUEST_FAILED_DSN: doctrine://default?queue_name=payment_request_failed
       PHP_DATE_TIMEZONE: ${PHP_DATE_TIMEZONE:-UTC}
     networks:
       - sylius
@@ -85,7 +89,7 @@ services:
   mysql:
     container_name: mysql
     # in production, we may want to use a managed database service
-    image: mysql:5.7 # Sylius is fully working on mysql 8.0 version
+    image: mysql:8.4
     environment:
       MYSQL_RANDOM_ROOT_PASSWORD: true
       MYSQL_DATABASE: sylius_prod

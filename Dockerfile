@@ -1,11 +1,11 @@
 # the different stages of this Dockerfile are meant to be built into separate images
 # https://docs.docker.com/compose/compose-file/#target
 
-ARG PHP_VERSION=8.1
-ARG NODE_VERSION=16
-ARG NGINX_VERSION=1.21
-ARG ALPINE_VERSION=3.15
-ARG COMPOSER_VERSION=2.4
+ARG PHP_VERSION=8.3
+ARG NODE_VERSION=20
+ARG NGINX_VERSION=1.27
+ARG ALPINE_VERSION=3.20
+ARG COMPOSER_VERSION=2.8
 ARG PHP_EXTENSION_INSTALLER_VERSION=latest
 
 FROM composer:${COMPOSER_VERSION} AS composer
@@ -93,16 +93,13 @@ RUN set -eux; \
 		make \
 	;
 
-# prevent the reinstallation of vendors at every changes in the source code
+# Local JavaScript packages in package.json are resolved from Composer vendors.
+COPY --from=base /srv/sylius/vendor /srv/sylius/vendor
 COPY package.json yarn.* ./
 RUN set -eux; \
     yarn install; \
     yarn cache clean
 
-COPY --from=base /srv/sylius/vendor/bitbag/cms-plugin/src/Resources/assets     vendor/bitbag/cms-plugin/src/Resources/assets
-COPY --from=base /srv/sylius/vendor/sylius/sylius/src/Sylius/Bundle/UiBundle/Resources/private       vendor/sylius/sylius/src/Sylius/Bundle/UiBundle/Resources/private/
-COPY --from=base /srv/sylius/vendor/sylius/sylius/src/Sylius/Bundle/AdminBundle/Resources/private    vendor/sylius/sylius/src/Sylius/Bundle/AdminBundle/Resources/private/
-COPY --from=base /srv/sylius/vendor/sylius/sylius/src/Sylius/Bundle/ShopBundle/Resources/private     vendor/sylius/sylius/src/Sylius/Bundle/ShopBundle/Resources/private/
 COPY --from=base /srv/sylius/assets ./assets
 
 COPY webpack.config.js ./
