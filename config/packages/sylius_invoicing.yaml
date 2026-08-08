@@ -1,0 +1,17 @@
+imports:
+    - { resource: "@SyliusInvoicingPlugin/config/config.yaml" }
+
+sylius_invoicing:
+    pdf_generator:
+        legacy: false
+
+knp_snappy:
+    pdf:
+        enabled: false
+    image:
+        enabled: false
+
+sylius_pdf_generation:
+    contexts:
+        sylius_invoicing:
+            adapter: dompdf

@@ -190,6 +190,18 @@
     "knplabs/knp-menu-bundle": {
         "version": "v2.2.1"
     },
+    "knplabs/knp-snappy-bundle": {
+        "version": "1.10",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "1.5",
+            "ref": "c81bdcf4a9d4e7b1959071457f9608631865d381"
+        },
+        "files": [
+            "config/packages/knp_snappy.yaml"
+        ]
+    },
     "laminas/laminas-code": {
         "version": "3.4.1"
     },
@@ -490,11 +502,27 @@
     "sylius/grid-bundle": {
         "version": "v1.5.1"
     },
+    "sylius/invoicing-plugin": {
+        "version": "2.2",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "1.0",
+            "ref": "d5c2fd325a1c407a6647a2cfe4be4589a3c791c4"
+        },
+        "files": [
+            "config/packages/sylius_invoicing.yaml",
+            "config/routes/sylius_invoicing.yaml"
+        ]
+    },
     "sylius/mailer-bundle": {
         "version": "v1.4.4"
     },
     "sylius/paypal-plugin": {
         "version": "v1.0.1"
+    },
+    "sylius/pdf-generation-bundle": {
+        "version": "v1.0.0"
     },
     "sylius/registry": {
         "version": "v1.4.1"
