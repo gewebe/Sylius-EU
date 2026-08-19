@@ -3469,16 +3469,16 @@
         },
         {
             "name": "gewebe/sylius-vat-plugin",
-            "version": "v2.2.1",
+            "version": "v2.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/gewebe/SyliusVATPlugin.git",
-                "reference": "579acdee36213fe703a98291ef898ea79e1f7433"
+                "reference": "fe2ba59ff1ba842554d78eaef4f94aa801438b8d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/gewebe/SyliusVATPlugin/zipball/579acdee36213fe703a98291ef898ea79e1f7433",
-                "reference": "579acdee36213fe703a98291ef898ea79e1f7433",
+                "url": "https://api.github.com/repos/gewebe/SyliusVATPlugin/zipball/fe2ba59ff1ba842554d78eaef4f94aa801438b8d",
+                "reference": "fe2ba59ff1ba842554d78eaef4f94aa801438b8d",
                 "shasum": ""
             },
             "require": {
@@ -3549,9 +3549,9 @@
             ],
             "support": {
                 "issues": "https://github.com/gewebe/SyliusVATPlugin/issues",
-                "source": "https://github.com/gewebe/SyliusVATPlugin/tree/v2.2.1"
+                "source": "https://github.com/gewebe/SyliusVATPlugin/tree/v2.2.2"
             },
-            "time": "2026-08-02T18:07:00+00:00"
+            "time": "2026-08-15T16:06:51+00:00"
         },
         {
             "name": "guzzlehttp/guzzle",
@@ -4772,16 +4772,16 @@
         },
         {
             "name": "league/flysystem-bundle",
-            "version": "3.7.0",
+            "version": "3.7.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/flysystem-bundle.git",
-                "reference": "5eb41be38fc3759f74c9e458a6a5f0ef5f49284a"
+                "reference": "9cccb6862c9fcd16e6d8a0fbd62254abb8017c99"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/flysystem-bundle/zipball/5eb41be38fc3759f74c9e458a6a5f0ef5f49284a",
-                "reference": "5eb41be38fc3759f74c9e458a6a5f0ef5f49284a",
+                "url": "https://api.github.com/repos/thephpleague/flysystem-bundle/zipball/9cccb6862c9fcd16e6d8a0fbd62254abb8017c99",
+                "reference": "9cccb6862c9fcd16e6d8a0fbd62254abb8017c99",
                 "shasum": ""
             },
             "require": {
@@ -4836,9 +4836,9 @@
             ],
             "support": {
                 "issues": "https://github.com/thephpleague/flysystem-bundle/issues",
-                "source": "https://github.com/thephpleague/flysystem-bundle/tree/3.7.0"
+                "source": "https://github.com/thephpleague/flysystem-bundle/tree/3.7.1"
             },
-            "time": "2026-03-28T22:14:56+00:00"
+            "time": "2026-08-10T15:55:07+00:00"
         },
         {
             "name": "league/flysystem-local",
@@ -6065,16 +6065,16 @@
         },
         {
             "name": "paragonie/sodium_compat",
-            "version": "v2.5.0",
+            "version": "v2.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/paragonie/sodium_compat.git",
-                "reference": "4714da6efdc782c06690bc72ce34fae7941c2d9f"
+                "reference": "3246b36803c177847e677862fedeb7f937869adb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/4714da6efdc782c06690bc72ce34fae7941c2d9f",
-                "reference": "4714da6efdc782c06690bc72ce34fae7941c2d9f",
+                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/3246b36803c177847e677862fedeb7f937869adb",
+                "reference": "3246b36803c177847e677862fedeb7f937869adb",
                 "shasum": ""
             },
             "require": {
@@ -6155,9 +6155,9 @@
             ],
             "support": {
                 "issues": "https://github.com/paragonie/sodium_compat/issues",
-                "source": "https://github.com/paragonie/sodium_compat/tree/v2.5.0"
+                "source": "https://github.com/paragonie/sodium_compat/tree/v2.5.2"
             },
-            "time": "2025-12-30T16:12:18+00:00"
+            "time": "2026-08-18T23:46:48+00:00"
         },
         {
             "name": "payum/core",
@@ -6411,16 +6411,16 @@
         },
         {
             "name": "payum/payum-bundle",
-            "version": "2.7.1",
+            "version": "2.7.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Payum/PayumBundle.git",
-                "reference": "f71fdfc3501a23a057232c9c5e75fc7e1c2ec440"
+                "reference": "854ed36ab02c00c350b70ae3f7656d6a980f8a66"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Payum/PayumBundle/zipball/f71fdfc3501a23a057232c9c5e75fc7e1c2ec440",
-                "reference": "f71fdfc3501a23a057232c9c5e75fc7e1c2ec440",
+                "url": "https://api.github.com/repos/Payum/PayumBundle/zipball/854ed36ab02c00c350b70ae3f7656d6a980f8a66",
+                "reference": "854ed36ab02c00c350b70ae3f7656d6a980f8a66",
                 "shasum": ""
             },
             "require": {
@@ -6512,9 +6512,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Payum/PayumBundle/issues",
-                "source": "https://github.com/Payum/PayumBundle/tree/2.7.1"
+                "source": "https://github.com/Payum/PayumBundle/tree/2.7.2"
             },
-            "time": "2026-02-10T19:25:28+00:00"
+            "time": "2026-07-07T12:12:48+00:00"
         },
         {
             "name": "php-http/discovery",
@@ -21223,12 +21223,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.3"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.6.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
