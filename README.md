@@ -2,7 +2,7 @@
 # Sylius EU
 
 This is a draft for a Sylius EU compliant template for starting new projects,
-based on Sylius 2.2 and Symfony 7.4.
+based on Sylius 2.3 and Symfony 7.4.
 
 ### Features
 - General Data Protection Regulation (GDPR)
@@ -10,22 +10,6 @@ based on Sylius 2.2 and Symfony 7.4.
 - EU VAT setup
 - EU billing and address information
 
-## Requirements
-
-- PHP 8.3 or newer
-- Composer 2
-- Node.js 20 and Yarn, or Docker with Compose
-
-## Upgrade notes
-
-The former BitBag CMS integration has been replaced by the official
-`sylius/cms-plugin`. The Setono Terms plugin is not part of this Sylius 2.2
-version because its available releases do not support Sylius 2.2. Projects that
-used its terms acceptance flow need a compatible replacement before deploying
-this upgrade.
-
-The official CMS plugin collects mandatory, non-identifying technical telemetry.
-See its `TELEMETRY_POLICY.md` for the exact scope.
 
 ## Installation
 
@@ -36,26 +20,6 @@ See its `TELEMETRY_POLICY.md` for the exact scope.
 Make sure you have installed [Docker](https://docs.docker.com/get-docker/) on your local machine.
 Execute `docker compose up -d` in your favorite terminal and wait some time until the services will be ready. You might want to see docker logs.
 Then enter `localhost` in your browser or execute `open localhost` in your terminal.
-
-#### Production
-
-The simplest way to deploy your Sylius store via Docker is via `docker-compose.prod.yml` configuration file.
-To do that you need to install [Docker](https://docs.docker.com/get-docker/) on your VPS and define `MYSQL_PASSWORD` environment.
-Then execute `docker compose -f docker-compose.prod.yml up -d` command in your terminal. The `MYSQL_PASSWORD` env will be automatically
-applied to the rest of the config.
-
-> When using a Virtual Private Server (VPS) we recommend having at least 2GB of RAM memory
-
-**Quick deploy:**
-```bash
-curl -fsSL https://get.docker.com -o get-docker.sh
-sudo sh get-docker.sh
-
-export MYSQL_PASSWORD=SLyPJLaye7
-
-docker compose -f docker-compose.prod.yml up -d
-docker compose -f docker-compose.prod.yml exec php bin/console sylius:fixtures:load default_eu --no-interaction
-```
 
 ## Troubleshooting
 
