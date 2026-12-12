@@ -78,3 +78,8 @@ default:
     gherkin:
         filters:
             tags: "~@todo&&~@cli" # CLI is excluded as it registers an error handler that mutes fatal errors
+
+panther:
+    extensions:
+        Behat\MinkExtension:
+            javascript_session: panther

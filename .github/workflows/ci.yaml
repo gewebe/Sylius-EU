@@ -110,6 +110,40 @@ jobs:
                     if-no-files-found: ignore
                     overwrite: true
 
+    eu-fixtures:
+        needs: get-matrix
+        runs-on: ubuntu-latest
+        name: "EU fixtures, PHP ${{ matrix.php }}, MySQL ${{ matrix.mysql }}"
+        timeout-minutes: 15
+        strategy:
+            fail-fast: false
+            matrix: ${{ fromJson(needs.get-matrix.outputs.matrix) }}
+
+        env:
+            APP_ENV: dev
+
+        steps:
+            -   name: Checkout
+                uses: actions/checkout@v4
+                with:
+                    ref: ${{ inputs.branch || github.sha }}
+
+            -   name: Build application
+                uses: SyliusLabs/BuildTestAppAction@v4
+                with:
+                    build_type: "app"
+                    cache_key: "${{ runner.os }}-php-${{ matrix.php }}-symfony-${{ matrix.symfony }}-composer-${{ hashFiles('composer.json', 'composer.lock') }}"
+                    cache_restore_key: "${{ runner.os }}-php-${{ matrix.php }}-symfony-${{ matrix.symfony }}-composer-"
+                    database: "mysql:${{ matrix.mysql }}"
+                    php_version: ${{ matrix.php }}
+                    symfony_version: ${{ matrix.symfony }}
+                    load_fixtures: "no"
+
+            -   name: Load EU shop fixtures
+                run: |
+                    bin/console vat:install:eu --no-interaction
+                    bin/console sylius:fixtures:load default_eu --no-interaction
+
     behat-ui:
         needs: get-matrix
         runs-on: ubuntu-latest
