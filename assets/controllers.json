@@ -1,5 +1,9 @@
 {
     "controllers": {
+        "@ehyiah/ux-quill": {
+            "quill": { "enabled": false },
+            "quill-maps": { "enabled": false }
+        },
         "@symfony/ux-autocomplete": {
             "autocomplete": {
                 "enabled": true,

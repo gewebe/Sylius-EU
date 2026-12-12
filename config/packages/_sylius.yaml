@@ -46,6 +46,7 @@ sylius_channel:
             classes:
                 model: App\Entity\Channel\Channel
 sylius_core:
+    order_by_identifier: true
     resources:
         avatar_image:
             classes:

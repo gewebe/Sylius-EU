@@ -2,7 +2,7 @@
 # https://docs.docker.com/compose/compose-file/#target
 
 ARG PHP_VERSION=8.3
-ARG NODE_VERSION=20
+ARG NODE_VERSION=22
 ARG NGINX_VERSION=1.27
 ARG ALPINE_VERSION=3.20
 ARG COMPOSER_VERSION=2.8
@@ -82,7 +82,7 @@ RUN chmod +x /usr/local/bin/docker-entrypoint
 ENTRYPOINT ["docker-entrypoint"]
 CMD ["php-fpm"]
 
-FROM node:${NODE_VERSION}-alpine${ALPINE_VERSION} AS sylius_node
+FROM node:${NODE_VERSION}-alpine AS sylius_node
 
 WORKDIR /srv/sylius
 
@@ -102,7 +102,7 @@ RUN set -eux; \
 
 COPY --from=base /srv/sylius/assets ./assets
 
-COPY webpack.config.js ./
+COPY .babelrc webpack.config.js ./
 RUN yarn build:prod
 
 COPY docker/node/docker-entrypoint.sh /usr/local/bin/docker-entrypoint
