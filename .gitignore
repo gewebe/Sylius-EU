@@ -54,6 +54,5 @@
 /public/media/cache/
 ###< liip/imagine-bundle ###
 
-# Reproducible PHP and frontend dependency sets (override global *.lock ignores).
-!/composer.lock
-!/yarn.lock
+/composer.lock
+/yarn.lock
