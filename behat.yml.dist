@@ -11,6 +11,8 @@ default:
     extensions:
         DMore\ChromeExtension\Behat\ServiceContainer\ChromeExtension: ~
 
+        Robertfausk\Behat\PantherExtension\ServiceContainer\PantherExtension: ~
+
         FriendsOfBehat\MinkDebugExtension:
             directory: etc/build
             clean_start: false
@@ -18,7 +20,7 @@ default:
 
         Behat\MinkExtension:
             files_path: "%paths.base%/vendor/sylius/sylius/src/Sylius/Behat/Resources/fixtures/"
-            base_url: "https://127.0.0.1:8080/"
+            base_url: "http://127.0.0.1:8080/"
             default_session: symfony
             javascript_session: chromedriver
             sessions:
@@ -28,6 +30,14 @@ default:
                     chrome:
                         api_url: http://127.0.0.1:9222
                         validate_certificate: false
+                panther:
+                    panther:
+                        manager_options:
+                            capabilities:
+                                goog:chromeOptions:
+                                    args:
+                                        - "--no-sandbox"
+                                        - "--disable-dev-shm-usage"
                 chrome_headless_second_session:
                     chrome:
                         api_url: http://127.0.0.1:9222
