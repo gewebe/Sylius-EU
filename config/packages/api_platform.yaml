@@ -4,6 +4,10 @@ api_platform:
             - '%kernel.project_dir%/config/api_platform'
             - '%kernel.project_dir%/src/Entity'
             - '%kernel.project_dir%/src/ApiResource'
+    defaults:
+        denormalization_context:
+            # JSON-LD metadata must not be written to Doctrine proxies.
+            ignored_attributes: ['@context', '@id', '@type']
     patch_formats:
         json: ['application/merge-patch+json']
     swagger:

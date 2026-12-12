@@ -2,8 +2,23 @@ imports:
     - { resource: "../vendor/sylius/sylius/src/Sylius/Behat/Resources/config/services.xml" }
 
 parameters:
+    env(TEST_SYLIUS_ADMIN_NOTIFICATIONS_ENABLED): '1'
     locale: en_US
     router.request_context.scheme: 'http'
+
+sylius_admin:
+    notifications:
+        enabled: '%env(bool:TEST_SYLIUS_ADMIN_NOTIFICATIONS_ENABLED)%'
+
+sylius_core:
+    shipping_address_based_taxation: false
+
+sylius_twig_hooks:
+    hooks:
+        'sylius_admin.order.show.content.sections.payments.item.actions':
+            refund:
+                template: '@SyliusAdmin/order/show/content/sections/payments/item/actions/refund.html.twig'
+                enabled: true
 
 sylius_api:
     enabled: true
@@ -12,3 +27,7 @@ services:
     App\Tests\Behat\OrderPlacedProducer:
         decorates: sylius_invoicing.event_producer.order_placed
         arguments: ['@.inner']
+
+    sylius.behat.element.admin.taxon.tree:
+        parent: sylius.behat.element
+        class: App\Tests\Behat\TaxonTreeElement
