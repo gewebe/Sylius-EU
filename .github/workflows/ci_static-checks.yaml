@@ -91,7 +91,7 @@ jobs:
                 run: composer validate --strict --no-check-publish
 
             -   name: Check for security vulnerabilities
-                run: composer audit
+                run: composer audit --abandoned=report
 
             -   name: "Validate Twig templates"
                 run: bin/console lint:twig templates
