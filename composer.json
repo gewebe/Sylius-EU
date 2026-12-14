@@ -37,7 +37,7 @@
         "sylius/sylius": "^2.3",
         "symfony/dotenv": "^7.4.26",
         "symfony/flex": "^2.12",
-        "symfony/runtime": "^7.4.26",
+        "symfony/runtime": "^8.2.1",
         "synolia/sylius-gdpr-plugin": "^2.2"
     },
     "require-dev": {
